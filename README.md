@@ -1,4 +1,6 @@
 # OpenEdDS
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25412265.svg)](https://doi.org/10.5281/zenodo.25412265)
+[![tests](https://github.com/AshishKatyal/openedds/actions/workflows/tests.yml/badge.svg)](https://github.com/AshishKatyal/openedds/actions/workflows/tests.yml)
 
 **Open talktorials for education data science and learning analytics.**
 
@@ -60,8 +62,11 @@ chapters. See [CONTRIBUTING.md](CONTRIBUTING.md) and start from the template in
 
 ## Cite
 
-See [CITATION.cff](CITATION.cff). Content (notebook text and figures) is CC BY 4.0
-([LICENSE-CONTENT.md](LICENSE-CONTENT.md)); code is MIT ([LICENSE](LICENSE)).
+If you use OpenEdDS in teaching or research, please cite:
+
+> Katyal, A. (2026). *OpenEdDS: open talktorials for education data science and learning analytics* (Version 0.1.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25412265
+
+Content (notebook text and figures) is CC BY 4.0 ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)); code is MIT ([LICENSE](LICENSE)).
 
 ## Part of a set of open tools for teachers
 
