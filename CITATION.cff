@@ -4,7 +4,7 @@ title: "OpenEdDS: open talktorials for education data science and learning analy
 authors:
   - family-names: Katyal
     given-names: Ashish
-version: 0.1.0
+version: 0.1.1
 date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/AshishKatyal/openedds"
