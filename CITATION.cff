@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use OpenEdDS in teaching or research, please cite it as below."
+title: "OpenEdDS: open talktorials for education data science and learning analytics"
+authors:
+  - family-names: Katyal
+    given-names: Ashish
+version: 0.1.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/AshishKatyal/openedds"
+keywords:
+  - learning analytics
+  - educational data mining
+  - education data science
+  - talktorials
