@@ -5,6 +5,7 @@ authors:
   - family-names: Katyal
     given-names: Ashish
 version: 0.1.1
+doi: 10.5281/zenodo.25412265
 date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/AshishKatyal/openedds"
